@@ -23,10 +23,6 @@ Experience it here: [Valentine Vibe Live](https://valentine-vibe-5x6ep6jbv-selva
 - **Icons**: Lucide React
 - **Image Generation**: html-to-image
 
-## 📸 Preview
-*(Note: Replace this with your actual app screenshot for the best impression)*
-
-![App Screenshot](public/screenshot.png)
 
 ## 📖 How to Use
 1. Enter your name and your partner's name.
